@@ -9,4 +9,4 @@
 
   > Args: {"status": "Reservation status, available/reserved/all"}
 * **/api/reservation/getdepositaddress**
-  > Args: {"kitty_id": "<kitty_id>"}
+  > Args: {"user_address": "<user_address>", "kitty_id": "<kitty_id>"}
