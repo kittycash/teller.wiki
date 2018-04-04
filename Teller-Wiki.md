@@ -22,8 +22,7 @@
 ```
 // Method: GET
 // Accept: application/json
-// URI: /api/reservation/getdepositaddress?useraddr=?&kittyid=?
+// URI: /api/reservation/getdepositaddress?kittyid=?
 // Args:
-//    userAddr: user address
 //    kittyID: kitty ID of required kitty box
 ```
