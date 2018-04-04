@@ -9,14 +9,7 @@
  "coin_type": "<coin_type>", "verification_code": "<verification_code>"}
 
 ```
-* **/api/reservation/cancel**
-```
-// Method: POST
-// Accept: application/json
-// URI: /api/reservation/cancel
-// Args:
-//    {"user_address": "<user_address>", "kitty_id": "<kitty_Id>"}
-```
+
 * **/api/reservation/getreservation**
 ```
 // Method: GET
